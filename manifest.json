@@ -1,0 +1,47 @@
+[
+  {
+    "id": "vidsrc-ro",
+    "name": "VidSrc RO",
+    "description": "Filme si seriale in romana si engleza de pe VidSrc",
+    "version": "1.0.0",
+    "author": "nuvio-ro",
+    "supportedTypes": ["movie", "tv"],
+    "filename": "providers/vidsrc.js",
+    "enabled": true,
+    "logo": "https://vidsrc.to/favicon.ico",
+    "contentLanguage": ["ro", "en"],
+    "formats": ["m3u8", "mp4"],
+    "limited": false,
+    "disabledPlatforms": []
+  },
+  {
+    "id": "superstream-ro",
+    "name": "SuperStream RO",
+    "description": "Sursa principala pentru filme si seriale HD",
+    "version": "1.0.0",
+    "author": "nuvio-ro",
+    "supportedTypes": ["movie", "tv"],
+    "filename": "providers/superstream.js",
+    "enabled": true,
+    "logo": "https://www.google.com/s2/favicons?domain=superstream.app&sz=64",
+    "contentLanguage": ["ro", "en"],
+    "formats": ["m3u8", "mp4"],
+    "limited": false,
+    "disabledPlatforms": []
+  },
+  {
+    "id": "desene-dublate",
+    "name": "Desene Dublate RO",
+    "description": "Desene animate dublate in romana de pe deseneledublate.com",
+    "version": "1.0.0",
+    "author": "nuvio-ro",
+    "supportedTypes": ["movie", "tv"],
+    "filename": "providers/deseneledublate.js",
+    "enabled": true,
+    "logo": "https://deseneledublate.com/favicon.ico",
+    "contentLanguage": ["ro"],
+    "formats": ["mp4", "m3u8"],
+    "limited": false,
+    "disabledPlatforms": []
+  }
+]
